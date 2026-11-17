@@ -4,6 +4,10 @@
 
 **当前公开版本：[v0.2.0 多房间版](https://github.com/Ywan033/hollow-knight-repro/releases/tag/v0.2.0)**
 
+**[🎮 在线试玩《烬灯行者》](https://ywan033.github.io/hollow-knight-repro/game/index.html)**
+
+推荐使用电脑浏览器和键盘，无需下载或安装。A / D 移动，空格跳跃，Shift 冲刺，J 攻击，E 点灯。
+
 v0.2.0 包含三个相连、可以往返的房间。点燃烬灯台后，倒下时会在灯旁复活；在守卫厅击败守卫、走进尽头的拱门即可通关。
 
 本项目是个人的非官方实验，与 Team Cherry 没有关联，不包含原作的任何素材。
